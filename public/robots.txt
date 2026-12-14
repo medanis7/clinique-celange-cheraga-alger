@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://clinique-celange-cheraga-alger.pages.dev/sitemap.xml

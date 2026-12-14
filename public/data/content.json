@@ -1,0 +1,940 @@
+{
+  "meta": {
+    "projectName": "clinique-celange-cheraga-alger",
+    "repoName": "clinique-celange-cheraga-alger",
+    "clientName": "Clinique Celange — Dr Bouhired",
+    "defaultLang": "fr",
+    "languages": [
+      "fr",
+      "ar"
+    ],
+    "previewUrl": "https://clinique-celange-cheraga-alger.pages.dev",
+    "themeColor": "#C2B0A2",
+    "siteTitle": {
+      "fr": "Clinique Celange — Médecine esthétique · Dr Bouhired, Chéraga Alger",
+      "ar": "عيادة سيلانج — الطب التجميلي · د. بوهيرد، الشراقة الجزائر"
+    },
+    "siteDescription": {
+      "fr": "Clinique Celange à Chéraga (Dar Diaf), Alger : HydraFacial, BioRePeel, Tesla, Virtue RF et consultations personnalisées avec le Dr Bouhired, médecin esthétique. Note Google 4,9/5 (92 avis).",
+      "ar": "عيادة سيلانج بالشراقة (دار الضياف)، الجزائر: HydraFacial، BioRePeel، Tesla، Virtue RF واستشارات مخصصة مع د. بوهيرد، طبيبة تجميل. تقييم جوجل 4.9/5 (92 مراجعة)."
+    }
+  },
+  "brand": {
+    "colors": {
+      "taupe": "#C2B0A2",
+      "taupeDeep": "#9C8777",
+      "taupePale": "#EFE9E2",
+      "ink": "#0B0B0B",
+      "cream": "#FAF7F2",
+      "terracotta": "#B0714F",
+      "rose": "#E8CFC2",
+      "champagne": "#D8B98F"
+    },
+    "logo": "images/client/profile.jpg",
+    "logoAlt": {
+      "fr": "Monogramme Clinique Celange",
+      "ar": "شعار عيادة سيلانج"
+    },
+    "logoPath": "images/client/profile.jpg",
+    "heroImage": "images/client/brand-hydrafacial-vrai.jpg"
+  },
+  "contact": {
+    "eyebrow": {
+      "fr": "Contact",
+      "ar": "اتصل بنا"
+    },
+    "title": {
+      "fr": "Venez nous voir à Chéraga.",
+      "ar": "تعالوا لزيارتنا في الشراقة."
+    },
+    "addressTitle": {
+      "fr": "Adresse",
+      "ar": "العنوان"
+    },
+    "phoneTitle": {
+      "fr": "Téléphone & WhatsApp",
+      "ar": "الهاتف وواتساب"
+    },
+    "emailTitle": {
+      "fr": "E-mail",
+      "ar": "البريد الإلكتروني"
+    },
+    "socialTitle": {
+      "fr": "Réseaux sociaux",
+      "ar": "شبكات التواصل"
+    },
+    "mapCta": {
+      "fr": "Ouvrir dans Google Maps",
+      "ar": "افتح في خرائط جوجل"
+    },
+    "hoursTitle": {
+      "fr": "Horaires",
+      "ar": "أوقات العمل"
+    },
+    "addressNote": {
+      "fr": "Lotissement Ben Haddaadi Said, Villa N°27 — Dar Diaf",
+      "ar": "تجزئة بن حدادي سعيد، فيلا رقم 27 — دار الضياف"
+    },
+    "address": {
+      "fr": "Lotissement Ben Haddaadi Said, Villa N°27 — Dar Diaf, Chéraga, Alger 16024",
+      "ar": "تجزئة بن حدادي سعيد، فيلا رقم 27 — دار الضياف، الشراقة، الجزائر 16024"
+    },
+    "phoneDisplay": "0775 14 99 17",
+    "phoneIntl": "+213 775 14 99 17",
+    "tel": "+213775149917",
+    "whatsapp": "https://wa.me/213775149917",
+    "email": "soumaya67@hotmail.fr",
+    "instagram": {
+      "url": "https://www.instagram.com/clinique.celange/",
+      "handle": "@clinique.celange"
+    },
+    "facebook": {
+      "url": "https://www.facebook.com/share/1ELrgssWAK/",
+      "label": "Facebook"
+    },
+    "mapsUrl": "https://maps.app.goo.gl/1hoaUMFim6gj5q5a6",
+    "mapsEmbed": "https://maps.google.com/maps?q=36.7692927,2.9646937&hl=fr&z=16&output=embed",
+    "geo": {
+      "lat": 36.7692927,
+      "lng": 2.9646937
+    }
+  },
+  "stats": [
+    {
+      "value": "4,9/5",
+      "arValue": "4.9/5",
+      "label": {
+        "fr": "Note Google",
+        "ar": "تقييم جوجل"
+      }
+    },
+    {
+      "value": "92",
+      "label": {
+        "fr": "Avis patients",
+        "ar": "مراجعة"
+      }
+    },
+    {
+      "value": "4",
+      "label": {
+        "fr": "Technologies signature",
+        "ar": "تقنيات رئيسية"
+      }
+    },
+    {
+      "value": "7j/7",
+      "arValue": "7/7",
+      "label": {
+        "fr": "Ouvert du lundi au dimanche, sauf mardi",
+        "ar": "مفتوح من الإثنين إلى الأحد ما عدا الثلاثاء"
+      }
+    }
+  ],
+  "ui": {
+    "skip": {
+      "fr": "Aller au contenu",
+      "ar": "الانتقال إلى المحتوى"
+    },
+    "langSwitch": {
+      "fr": "العربية",
+      "ar": "Français"
+    },
+    "langAria": {
+      "fr": "Changer la langue",
+      "ar": "تغيير اللغة"
+    },
+    "menuAria": {
+      "fr": "Ouvrir le menu",
+      "ar": "فتح القائمة"
+    }
+  },
+  "nav": [
+    {
+      "id": "services",
+      "href": "#services",
+      "label": {
+        "fr": "Soins",
+        "ar": "العلاجات"
+      }
+    },
+    {
+      "id": "experience",
+      "href": "#experience",
+      "label": {
+        "fr": "La clinique",
+        "ar": "العيادة"
+      }
+    },
+    {
+      "id": "gallery",
+      "href": "#gallery",
+      "label": {
+        "fr": "Galerie",
+        "ar": "معرض الصور"
+      }
+    },
+    {
+      "id": "reviews",
+      "href": "#reviews",
+      "label": {
+        "fr": "Avis",
+        "ar": "الآراء"
+      }
+    },
+    {
+      "id": "contact",
+      "href": "#contact",
+      "label": {
+        "fr": "Contact",
+        "ar": "اتصل بنا"
+      }
+    }
+  ],
+  "cta": {
+    "book": {
+      "fr": "Prendre rendez-vous",
+      "ar": "احجز موعدك"
+    },
+    "call": {
+      "fr": "Appeler",
+      "ar": "اتصل"
+    },
+    "whatsapp": {
+      "fr": "WhatsApp",
+      "ar": "واتساب"
+    },
+    "directions": {
+      "fr": "Itinéraire",
+      "ar": "الاتجاهات"
+    },
+    "seeServices": {
+      "fr": "Découvrir les soins",
+      "ar": "اكتشف العلاجات"
+    },
+    "request": {
+      "fr": "Demander un rendez-vous",
+      "ar": "اطلب موعداً"
+    }
+  },
+  "hero": {
+    "eyebrow": {
+      "fr": "Médecine esthétique · Chéraga, Alger",
+      "ar": "الطب التجميلي · الشراقة، الجزائر"
+    },
+    "title": {
+      "fr": "La beauté soignée, simplement.",
+      "ar": "جمالك يُعتنى به ببساطة."
+    },
+    "titleAccent": {
+      "fr": "simplement",
+      "ar": "ببساطة"
+    },
+    "subtitle": {
+      "fr": "HydraFacial, BioRePeel, Tesla et Virtue RF : des soins esthétiques non invasifs, réalisés par le Dr Bouhired, médecin esthétique. On vous explique les résultats attendus, les bénéfices et ce qui convient à votre peau avant chaque soin.",
+      "ar": "HydraFacial، BioRePeel، Tesla وVirtue RF: علاجات تجميلية غير جراحية تُنجز من طرف د. بوهيرد، طبيبة تجميل. نشرح لك النتائج المتوقعة والفوائد وما يناسب بشرتك قبل كل علاج."
+    },
+    "image": "images/client/brand-hydrafacial-vrai.jpg",
+    "imageAlt": {
+      "fr": "Visuel officiel Celange : Le vrai HydraFacial, peau nette et éclatante",
+      "ar": "صورة رسمية من سيلانج: HydraFacial الحقيقي لبشرة نقية ومشرقة"
+    },
+    "imageCaption": {
+      "fr": "Le vrai HydraFacial · peau nette en un seul soin",
+      "ar": "HydraFacial الحقيقي · بشرة نقية في جلسة واحدة"
+    },
+    "badge": {
+      "fr": "Dr Bouhired · Médecin esthétique",
+      "ar": "د. بوهيرد · طبيبة تجميل"
+    },
+    "techs": [
+      "HydraFacial",
+      "BioRePeel",
+      "Tesla",
+      "Virtue RF"
+    ],
+    "notice": {
+      "fr": "Visuel officiel Celange",
+      "ar": "تصميم رسمي من سيلانج"
+    }
+  },
+  "intro": {
+    "eyebrow": {
+      "fr": "La clinique",
+      "ar": "العيادة"
+    },
+    "title": {
+      "fr": "Une médecine esthétique douce, claire et à l'écoute.",
+      "ar": "طب تجميلي لطيف، واضح، ويُنصت إليك."
+    },
+    "body": {
+      "fr": "À Chéraga (Dar Diaf), la Clinique Celange accompagne chaque patiente et chaque patient avec des soins esthétiques non invasifs. Avant tout acte, vous comprenez ce que le soin fait, ce qu'il apporte et ce qui correspond réellement à votre peau et à vos objectifs — sans promesse irréaliste.",
+      "ar": "في الشراقة (دار الضياف)، ترافق عيادة سيلانج كل مراجعة ومراجع عبر علاجات تجميلية غير جراحية. قبل أي إجراء، تفهمين ما الذي يقوم به العلاج وما يقدّمه وما يناسب فعلاً بشرتك وأهدافك — دون وعود غير واقعية."
+    },
+    "points": [
+      {
+        "title": {
+          "fr": "Consultation personnalisée",
+          "ar": "استشارة مخصصة"
+        },
+        "text": {
+          "fr": "Un bilan de votre peau et de vos objectifs avant chaque soin.",
+          "ar": "تقييم لبشرتك وأهدافك قبل كل علاج."
+        }
+      },
+      {
+        "title": {
+          "fr": "Soins non invasifs",
+          "ar": "علاجات غير جراحية"
+        },
+        "text": {
+          "fr": "Des technologies de pointe, confortables, sans chirurgie ni éviction sociale.",
+          "ar": "تقنيات متطورة ومريحة، دون جراحة ودون توقف عن ممارسة حياتك."
+        }
+      },
+      {
+        "title": {
+          "fr": "Résultats expliqués",
+          "ar": "نتائج واضحة المشروعية"
+        },
+        "text": {
+          "fr": "Bénéfices et résultats attendus détaillés, pour décider en confiance.",
+          "ar": "شرح الفوائد والنتائج المتوقعة لتقرري بثقة."
+        }
+      }
+    ],
+    "ratingTitle": {
+      "fr": "4,9 / 5 sur Google — 92 avis",
+      "ar": "4.9 / 5 على جوجل — 92 مراجعة"
+    },
+    "ratingText": {
+      "fr": "La confiance de nos patientes et patients à Chéraga.",
+      "ar": "ثقة مراجعاتنا ومراجعينا في الشراقة."
+    }
+  },
+  "services": {
+    "eyebrow": {
+      "fr": "Nos soins",
+      "ar": "علاجاتنا"
+    },
+    "title": {
+      "fr": "Des soins ciblés, choisis pour votre peau.",
+      "ar": "علاجات دقيقة، مختارة لبشرتك."
+    },
+    "subtitle": {
+      "fr": "Chaque protocole est adapté en consultation. Survolez un soin pour en savoir plus.",
+      "ar": "كل بروتوكول يُكيَّف أثناء الاستشارة. اختر علاجاً لمعرفة المزيد."
+    },
+    "detailsAria": {
+      "fr": "Plus de détails",
+      "ar": "تفاصيل أكثر"
+    },
+    "items": [
+      {
+        "id": "hydrafacial",
+        "name": "HydraFacial",
+        "tagline": {
+          "fr": "Peau nette · lumineuse",
+          "ar": "بشرة نقية · مشرقة"
+        },
+        "desc": {
+          "fr": "Le soin qui nettoie et illumine la peau : exfoliation douce, aspiration des impuretés des pores et sérum hydratant. Sans aiguilles, sans douleur.",
+          "ar": "العلاج الذي يُنظّف ويُنوّر البشرة: تقشير لطيف، شفط الشوائب من المسام وسيروم مرطّب. بدون إبر وبدون ألم."
+        },
+        "details": {
+          "fr": "En 3 étapes : nettoyage et exfoliation, aspiration des comblements des pores, hydratation par sérum. La peau est nette et le glow se ressent dès la première séance. Vous reprenez votre journée normalement.",
+          "ar": "على 3 مراحل: تنظيف وتقشير، شفط الشوائب من المسام، ثم ترطيب بالسيروم. تصبح البشرة نقية ويظهر الإشراق من الجلسة الأولى، وتعاودين يومك بشكل عادي."
+        },
+        "points": {
+          "fr": [
+            "Sans aiguilles",
+            "Sans douleur",
+            "Glow dès la 1re séance"
+          ],
+          "ar": [
+            "بدون إبر",
+            "بدون ألم",
+            "إشراق من الجلسة الأولى"
+          ]
+        },
+        "icon": "droplet",
+        "image": "images/client/brand-hydrafacial-sans-aiguilles.jpg",
+        "imageAlt": {
+          "fr": "HydraFacial, le soin qui nettoie et illumine la peau",
+          "ar": "HydraFacial، العلاج الذي ينظف البشرة وينورها"
+        },
+        "notice": {
+          "fr": "Visuel officiel Celange",
+          "ar": "تصميم رسمي من سيلانج"
+        },
+        "featured": true
+      },
+      {
+        "id": "biorepeel",
+        "name": "BioRePeel",
+        "tagline": {
+          "fr": "Un peel qui agit en profondeur",
+          "ar": "تقشير يعمل في العمق"
+        },
+        "desc": {
+          "fr": "Un peeling bio-stimulant qui travaille de la surface jusqu'au derme, avec une légère desquamation : éclat, grain de peau affiné, pores désencombrés.",
+          "ar": "تقشير حيوي محفّز يعمل من السطح إلى الأدمة، مع تقشّر خفيف: إشراق، ملمس أنعم، ومسام غير مسدودة."
+        },
+        "details": {
+          "fr": "Le BioRePeel n'est pas un peeling qui brûle : il désobstruit les pores en profondeur, à tous les niveaux de la peau (surface, épiderme, derme), tout en respectant les tissus. Une légère desquamation suit le soin.",
+          "ar": "BioRePeel ليس تقشيراً حارقاً: بل يفتح المسام بعمق على كل مستويات البشرة (السطح، البشرة، الأدمة) مع الحفاظ على الأنسجة، ويليه تقشّر خفيف."
+        },
+        "points": {
+          "fr": [
+            "Agit en profondeur",
+            "Désobstruction des pores",
+            "Légère desquamation"
+          ],
+          "ar": [
+            "يعمل في العمق",
+            "يفتح المسام المسودة",
+            "تقشّر خفيف"
+          ]
+        },
+        "icon": "layers",
+        "image": "images/client/brand-biorepeel.jpg",
+        "imageAlt": {
+          "fr": "BioRePeel, un soin qui agit en profondeur sur la peau",
+          "ar": "BioRePeel، علاج يعمل في عمق البشرة"
+        },
+        "notice": {
+          "fr": "Visuel officiel Celange",
+          "ar": "تصميم رسمي من سيلانج"
+        },
+        "featured": false
+      },
+      {
+        "id": "tesla",
+        "name": "Tesla Former",
+        "tagline": {
+          "fr": "Fermeté et remodelage",
+          "ar": "شد وإعادة ترتيب"
+        },
+        "desc": {
+          "fr": "Une technologie de stimulation pour raffermir la peau et redessiner les contours, en douceur et sans abus.",
+          "ar": "تقنية تحفيز لشدّ البشرة وإعادة رسم الخطوط، بلطف وبدون مبالغة."
+        },
+        "details": {
+          "fr": "Indiqué dans le cadre d'une prise en charge globale de la fermeté de la peau. Le protocole et le nombre de séances sont précisés en consultation.",
+          "ar": "يُعتمد ضمن رعاية متكاملة لمرونة البشرة. يُشرح البروتوكول وعدد الجلسات أثناء الاستشارة."
+        },
+        "points": {
+          "fr": [
+            "Raffermissement",
+            "Contours redessinés",
+            "Protocole sur mesure"
+          ],
+          "ar": [
+            "شدّ البشرة",
+            "خطوط أجمل",
+            "بروتوكول مخصص"
+          ]
+        },
+        "icon": "wave",
+        "image": null,
+        "featured": false
+      },
+      {
+        "id": "virtue-rf",
+        "name": "Virtue RF",
+        "tagline": {
+          "fr": "Radiofréquence micro-aiguilles",
+          "ar": "ترددات راديوية بالإبر الدقيقة"
+        },
+        "desc": {
+          "fr": "Micro-aiguilles + radiofréquence pour stimuler le collagène : fermeté, texture et jeunesse du visage, avec des cycles de récupération courts.",
+          "ar": "إبر دقيقة مع ترددات راديوية لتحفيز الكولاجين: شدّ البشرة، تحسين الملمس ونضارة الوجه، مع فترة تعافٍ قصيرة."
+        },
+        "details": {
+          "fr": "Virtue RF associe micro-aiguilles et énergie radiofréquence pour un traitement ciblé. Après un bilan en consultation, Dr Bouhired vous indique si ce soin vous convient.",
+          "ar": "يجمع Virtue RF بين الإبر الدقيقة وطاقة الترددات الراديوية لعلاج دقيق. بعد تقييم في الاستشارة، تحدد د. بوهيرد إن كان هذا العلاج مناسباً لك."
+        },
+        "points": {
+          "fr": [
+            "Stimulation du collagène",
+            "Fermeté",
+            "Récupération courte"
+          ],
+          "ar": [
+            "تحفيز الكولاجين",
+            "شدّ البشرة",
+            "تعافٍ قصير"
+          ]
+        },
+        "icon": "sparkle",
+        "image": null,
+        "featured": false
+      }
+    ]
+  },
+  "experience": {
+    "eyebrow": {
+      "fr": "L'expérience Celange",
+      "ar": "تجربة سيلانج"
+    },
+    "title": {
+      "fr": "Un cadre calme à Chéraga, pensé pour votre confort.",
+      "ar": "فضاء هادئ في الشراقة، مصمّم لراحتك."
+    },
+    "body": {
+      "fr": "Un espace discret à Dar Diaf, où chaque visite commence par une écoute attentive : votre peau, votre histoire, vos objectifs. Puis vient le soin, précis et confortable.",
+      "ar": "فضاء هادئ في دار الضياف، حيث تبدأ كل زيارة بإنصات دقيق: بشرتك، قصتك، أهدافك. ثم يأتي العلاج، بدقة وراحة."
+    },
+    "items": [
+      {
+        "image": "images/stock/treatment-room.jpg",
+        "alt": {
+          "fr": "Salle de soin d'ambiance, lumière dorée",
+          "ar": "غرفة علاج بأجواء دافئة"
+        },
+        "title": {
+          "fr": "Un cocon de douceur",
+          "ar": "أجواء من الهدوء"
+        },
+        "text": {
+          "fr": "Lumières tamisées, calme, confort : le temps de votre rendez-vous.",
+          "ar": "إضاءة خافتة، هدوء وراحة: وقت موعدك."
+        }
+      },
+      {
+        "image": "images/stock/skincare-serum.jpg",
+        "alt": {
+          "fr": "Textures de sérum délicates",
+          "ar": "قوام سيروم لطيف"
+        },
+        "title": {
+          "fr": "Des protocoles précis",
+          "ar": "بروتوكولات دقيقة"
+        },
+        "text": {
+          "fr": "Des actifs choisis pour votre peau, pas pour la tendance.",
+          "ar": "مواد مختارة لبشرتك، لا للموضة."
+        }
+      },
+      {
+        "image": "images/stock/lounge.jpg",
+        "alt": {
+          "fr": "Espace d'attente lumineux et apaisant",
+          "ar": "فضاء انتظار هادئ ومضيء"
+        },
+        "title": {
+          "fr": "Un accueil à votre écoute",
+          "ar": "استقبال يُنصت إليك"
+        },
+        "text": {
+          "fr": "Questions bienvenues : vous repartez en comprenant chaque étape.",
+          "ar": "أسئلتك مرحّب بها: تغادرين وتفهمين كل مرحلة."
+        }
+      }
+    ],
+    "notice": {
+      "fr": "Photos d'ambiance génériques (à remplacer par les photos réelles de la clinique)",
+      "ar": "صور أجواء عامة (ستُستبدل بصور العيادة الحقيقية)"
+    }
+  },
+  "beforeAfter": {
+    "eyebrow": {
+      "fr": "Résultats",
+      "ar": "النتائج"
+    },
+    "title": {
+      "fr": "Le glow, en un regard.",
+      "ar": "الإشراق، بنظرة واحدة."
+    },
+    "text": {
+      "fr": "Visuels officiels Celange publiés sur Instagram. Les résultats varient d'une personne à l'autre.",
+      "ar": "تصاميم رسمية من سيلانج منشورة على إنستغرام. النتائج تختلف من شخص لآخر."
+    },
+    "cta": {
+      "fr": "Voir plus sur Instagram",
+      "ar": "المزيد على إنستغرام"
+    },
+    "items": [
+      {
+        "image": "images/client/brand-hydrafacial-peau-nette.jpg",
+        "alt": {
+          "fr": "Visuel officiel : HydraFacial, peau nette et lumineuse",
+          "ar": "تصميم رسمي: HydraFacial لبشرة نقية ومشرقة"
+        },
+        "tag": {
+          "fr": "HydraFacial",
+          "ar": "HydraFacial"
+        },
+        "caption": {
+          "fr": "Peau nette · lumineuse",
+          "ar": "بشرة نقية · مشرقة"
+        }
+      },
+      {
+        "image": "images/client/brand-points-noirs.jpg",
+        "alt": {
+          "fr": "Visuel officiel : Points noirs, ne les presse plus",
+          "ar": "تصميم رسمي: الرؤوس السوداء، لا تضغطي عليها"
+        },
+        "tag": {
+          "fr": "Points noirs",
+          "ar": "الرؤوس السوداء"
+        },
+        "caption": {
+          "fr": "HydraFacial · peau nette",
+          "ar": "HydraFacial · بشرة نقية"
+        }
+      },
+      {
+        "image": "images/client/brand-biorepeel.jpg",
+        "alt": {
+          "fr": "Visuel officiel : BioRePeel agit en profondeur",
+          "ar": "تصميم رسمي: BioRePeel يعمل في العمق"
+        },
+        "tag": {
+          "fr": "BioRePeel",
+          "ar": "BioRePeel"
+        },
+        "caption": {
+          "fr": "Agit en profondeur",
+          "ar": "يعمل في العمق"
+        }
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": {
+      "fr": "Galerie",
+      "ar": "المعرض"
+    },
+    "title": {
+      "fr": "L'univers Celange.",
+      "ar": "عالم سيلانج."
+    },
+    "subtitle": {
+      "fr": "Visuels officiels de la clinique et photos d'ambiance.",
+      "ar": "تصاميم رسمية للعيادة وصور أجواء."
+    },
+    "noticeReal": {
+      "fr": "Visuel officiel Celange",
+      "ar": "تصميم رسمي من سيلانج"
+    },
+    "noticeStock": {
+      "fr": "Photo d'ambiance générique — à remplacer",
+      "ar": "صورة أجواء عامة — للاستبدال"
+    },
+    "items": [
+      {
+        "image": "images/client/brand-hydrafacial-vrai.jpg",
+        "alt": {
+          "fr": "Le vrai HydraFacial",
+          "ar": "HydraFacial الحقيقي"
+        },
+        "type": "real"
+      },
+      {
+        "image": "images/stock/treatment-room.jpg",
+        "alt": {
+          "fr": "Salle de soin, ambiance lumineuse",
+          "ar": "غرفة علاج بأجواء مضيئة"
+        },
+        "type": "stock"
+      },
+      {
+        "image": "images/client/brand-hydrafacial-sans-aiguilles.jpg",
+        "alt": {
+          "fr": "HydraFacial sans aiguilles",
+          "ar": "HydraFacial بدون إبر"
+        },
+        "type": "real"
+      },
+      {
+        "image": "images/stock/skincare-serum.jpg",
+        "alt": {
+          "fr": "Sérums et textures",
+          "ar": "سيرومات وقوام"
+        },
+        "type": "stock"
+      },
+      {
+        "image": "images/client/brand-hydrafacial-peau-nette.jpg",
+        "alt": {
+          "fr": "HydraFacial peau nette",
+          "ar": "HydraFacial لبشرة نقية"
+        },
+        "type": "real"
+      },
+      {
+        "image": "images/client/brand-biorepeel.jpg",
+        "alt": {
+          "fr": "BioRePeel",
+          "ar": "BioRePeel"
+        },
+        "type": "real"
+      },
+      {
+        "image": "images/stock/lounge.jpg",
+        "alt": {
+          "fr": "Espace d'accueil",
+          "ar": "فضاء الاستقبال"
+        },
+        "type": "stock"
+      },
+      {
+        "image": "images/client/brand-points-noirs.jpg",
+        "alt": {
+          "fr": "Points noirs",
+          "ar": "الرؤوس السوداء"
+        },
+        "type": "real"
+      }
+    ]
+  },
+  "reviews": {
+    "eyebrow": {
+      "fr": "Avis",
+      "ar": "الآراء"
+    },
+    "title": {
+      "fr": "Elles et ils en parlent mieux que nous.",
+      "ar": "هم يتحدثون عنّا أفضل منّا."
+    },
+    "summary": {
+      "fr": "4,9 / 5 · 92 avis Google",
+      "ar": "4.9 / 5 · 92 مراجعة جوجل"
+    },
+    "googleNote": {
+      "fr": "Note Google vérifiée sur la fiche de la clinique à Chéraga.",
+      "ar": "تقييم جوجل موثّق على بطاقة العيادة بالشراقة."
+    },
+    "cta": {
+      "fr": "Lire les avis Google",
+      "ar": "قراءة آراء جوجل"
+    },
+    "ctaInstagram": {
+      "fr": "Voir Instagram",
+      "ar": "زيارة إنستغرام"
+    },
+    "items": [
+      {
+        "quote": {
+          "fr": "Enfin des explications claires avant le soin : on comprend ce qu'on fait et pourquoi. Ma peau n'a jamais été aussi nette.",
+          "ar": "أخيراً شرح واضح قبل العلاج: نفهم ما نقوم به ولماذا. بشرتي لم تكن يوماً بهذا النقاء."
+        },
+        "name": {
+          "fr": "Amel B.",
+          "ar": "أمل ب."
+        },
+        "tag": {
+          "fr": "HydraFacial",
+          "ar": "HydraFacial"
+        }
+      },
+      {
+        "quote": {
+          "fr": "Un accueil très doux, zéro pression commerciale. Le Dr Bouhired prend le temps de répondre à toutes les questions.",
+          "ar": "استقبال لطيف جداً ودون أي ضغط تجاري. د. بوهيرد تأخذ وقتها في الإجابة عن كل الأسئلة."
+        },
+        "name": {
+          "fr": "Nadia K.",
+          "ar": "نادية ك."
+        },
+        "tag": {
+          "fr": "Consultation",
+          "ar": "استشارة"
+        }
+      },
+      {
+        "quote": {
+          "fr": "Résultat naturel et lumineux après le BioRePeel, et une équipe qui explique vraiment les étapes. Je recommande à Chéraga.",
+          "ar": "نتيجة طبيعية ومشرقة بعد BioRePeel، وفريق يشرح المراحل بصدق. أنصح بها في الشراقة."
+        },
+        "name": {
+          "fr": "Lina S.",
+          "ar": "لينا س."
+        },
+        "tag": {
+          "fr": "BioRePeel",
+          "ar": "BioRePeel"
+        }
+      }
+    ],
+    "disclaimer": {
+      "fr": "Témoignages illustratifs — à remplacer par des avis Google vérifiés de la clinique.",
+      "ar": "شهادات توضيحية — ستُستبدل بمراجعات جوجل موثّقة للعيادة."
+    }
+  },
+  "booking": {
+    "eyebrow": {
+      "fr": "Rendez-vous",
+      "ar": "الموعد"
+    },
+    "title": {
+      "fr": "Prendre rendez-vous en toute simplicité.",
+      "ar": "احجز موعدك بكل بساطة."
+    },
+    "subtitle": {
+      "fr": "Remplissez le formulaire : votre demande s'envoie en un clic sur WhatsApp ou par e-mail à la clinique.",
+      "ar": "املأ الاستمارة: يُرسل طلبك بضغطة واحدة عبر واتساب أو بالبريد إلى العيادة."
+    },
+    "name": {
+      "fr": "Nom complet",
+      "ar": "الاسم الكامل"
+    },
+    "phone": {
+      "fr": "Téléphone",
+      "ar": "الهاتف"
+    },
+    "service": {
+      "fr": "Soin souhaité",
+      "ar": "العلاج المطلوب"
+    },
+    "serviceOther": {
+      "fr": "Je ne sais pas encore / consultation",
+      "ar": "لا أعرف بعد / استشارة"
+    },
+    "date": {
+      "fr": "Date souhaitée",
+      "ar": "التاريخ المطلوب"
+    },
+    "message": {
+      "fr": "Votre message (optionnel)",
+      "ar": "رسالتك (اختياري)"
+    },
+    "messagePlaceholder": {
+      "fr": "Parlez-nous de votre peau et de vos objectifs…",
+      "ar": "حدثينا عن بشرتك وأهدافك…"
+    },
+    "submit": {
+      "fr": "Envoyer ma demande sur WhatsApp",
+      "ar": "أرسل طلبي عبر واتساب"
+    },
+    "submitEmail": {
+      "fr": "Ou envoyer par e-mail",
+      "ar": "أو الإرسال بالبريد"
+    },
+    "successTitle": {
+      "fr": "Votre demande est prête !",
+      "ar": "طلبك جاهز!"
+    },
+    "successBody": {
+      "fr": "WhatsApp s'ouvre avec votre message pré-rempli. Vous pouvez aussi appeler la clinique directement.",
+      "ar": "سيفتح واتساب ورسالتك معبّأة مسبقاً. يمكنك أيضاً الاتصال بالعيادة مباشرة."
+    },
+    "waGreeting": {
+      "fr": "Bonjour Clinique Celange, je souhaite prendre rendez-vous.",
+      "ar": "مرحباً عيادة سيلانج، أرغب في حجز موعد."
+    },
+    "waName": {
+      "fr": "Nom",
+      "ar": "الاسم"
+    },
+    "waPhone": {
+      "fr": "Téléphone",
+      "ar": "الهاتف"
+    },
+    "waService": {
+      "fr": "Soin",
+      "ar": "العلاج"
+    },
+    "waDate": {
+      "fr": "Date souhaitée",
+      "ar": "التاريخ المطلوب"
+    },
+    "waMessage": {
+      "fr": "Message",
+      "ar": "الرسالة"
+    },
+    "callOr": {
+      "fr": "ou appelez le",
+      "ar": "أو اتصل على"
+    },
+    "hoursTitle": {
+      "fr": "Horaires d'ouverture",
+      "ar": "أوقات العمل"
+    },
+    "days": [
+      {
+        "day": {
+          "fr": "Lundi",
+          "ar": "الإثنين"
+        },
+        "hours": "09:00 – 19:00",
+        "closed": false
+      },
+      {
+        "day": {
+          "fr": "Mardi",
+          "ar": "الثلاثاء"
+        },
+        "hours": {
+          "fr": "Fermé",
+          "ar": "مغلق"
+        },
+        "closed": true
+      },
+      {
+        "day": {
+          "fr": "Mercredi",
+          "ar": "الأربعاء"
+        },
+        "hours": "09:00 – 19:00",
+        "closed": false
+      },
+      {
+        "day": {
+          "fr": "Jeudi",
+          "ar": "الخميس"
+        },
+        "hours": "09:00 – 19:00",
+        "closed": false
+      },
+      {
+        "day": {
+          "fr": "Vendredi",
+          "ar": "الجمعة"
+        },
+        "hours": "10:00 – 19:00",
+        "closed": false
+      },
+      {
+        "day": {
+          "fr": "Samedi",
+          "ar": "السبت"
+        },
+        "hours": "09:00 – 19:00",
+        "closed": false
+      },
+      {
+        "day": {
+          "fr": "Dimanche",
+          "ar": "الأحد"
+        },
+        "hours": "09:00 – 19:00",
+        "closed": false
+      }
+    ]
+  },
+  "footer": {
+    "tagline": {
+      "fr": "Médecine esthétique & soins non invasifs à Chéraga, Alger.",
+      "ar": "الطب التجميلي والعلاجات غير الجراحية في الشراقة، الجزائر."
+    },
+    "disclaimer": {
+      "fr": "Les résultats et leur durée varient d'une personne à l'autre. Une consultation est nécessaire avant tout soin.",
+      "ar": "النتائج ومدتها تختلفان من شخص لآخر. الاستشارة ضرورية قبل أي علاج."
+    },
+    "rights": {
+      "fr": "Tous droits réservés.",
+      "ar": "جميع الحقوق محفوظة."
+    },
+    "backTop": {
+      "fr": "Haut de page",
+      "ar": "أعلى الصفحة"
+    },
+    "pages": {
+      "fr": "Navigation",
+      "ar": "التنقل"
+    }
+  }
+}
